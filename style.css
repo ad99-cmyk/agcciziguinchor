@@ -1,0 +1,17 @@
+body{
+    background-color: rgb(251, 254, 254);
+    background-image: url(Ziguinchor2.jpg);
+}
+table{
+    text-align: center;
+    margin:auto;
+}
+a{
+    text-decoration: none;
+    color: black;
+    font-size: 25px;
+}
+p{
+    font-size: 20px;
+    color: beige;
+}
